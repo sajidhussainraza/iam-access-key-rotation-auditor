@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iam-access-key-rotation-auditor"
+version = "1.0.0"
+description = "Old keys, multiple keys, unused keys: audit them all"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sajid Hussain Raza", email = "info@cyberlegends.org"}]
+requires-python = ">=3.9"
+keywords = ["iam", "access-keys", "credential-rotation", "aws-iam", "python"]
+
+[project.scripts]
+iam-access-key-rotation-auditor = "iam_access_key_rotation_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
